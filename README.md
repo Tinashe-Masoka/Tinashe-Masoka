@@ -1,8 +1,8 @@
-![Tinashe Masoka | Hardware and software](banner.svg)
+![Tinashe Masoka | Hardware and software](banner.gif)
 
 I study engineering at the University of Alberta. I like working close to the hardware, from decoding button presses on an Arduino to writing ARM assembly that a C program can call.
 
-![Human subclasses and the creation of Tinashe](tinashe.svg)
+![Human subclasses and the creation of Tinashe](tinashe.gif)
 
 ### Selected projects
 
