@@ -6,4 +6,15 @@
 <text x="45" y="148" font-family="monospace" font-size="21" fill="#71e5cc">Hardware + software</text>
 <path d="M540 92h36V44h48v48h48V44h48v48h48V44h48v48h84" stroke="#71e5cc" stroke-width="5" fill="none"/>
 <path d="M540 164h84v-48h96v48h48v-48h96v48h36" stroke="#ffb477" stroke-width="5" fill="none"/>
+<style>
+.trace {stroke-dasharray:42 760;animation:scan 5s linear infinite}
+.second {animation-duration:6s;animation-delay:-3s}
+@keyframes scan {from {stroke-dashoffset:42} to {stroke-dashoffset:-760}}
+@media (prefers-reduced-motion:reduce){.trace {display:none}}
+</style>
+<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">
+<path class="trace" d="M540 92h36V44h48v48h48V44h48v48h48V44h48v48h84"/>
+<path class="trace second" d="M540 164h84v-48h96v48h48v-48h96v48h36"/>
+</g>
 </svg>
+
