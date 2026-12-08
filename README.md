@@ -2,6 +2,8 @@
 
 I study engineering at the University of Alberta. I like working close to the hardware, from decoding button presses on an Arduino to writing ARM assembly that a C program can call.
 
+![Human subclasses and the creation of Tinashe](tinashe.svg)
+
 ### Selected projects
 
 | Project | What I built |
