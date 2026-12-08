@@ -1,8 +1,8 @@
 ![Tinashe Masoka | Hardware and software](banner.gif)
 
-I study engineering at the University of Alberta. I like working close to the hardware, from decoding button presses on an Arduino to writing ARM assembly that a C program can call.
+I study computer engineering at the University of Alberta. I like working close to the hardware, from decoding button presses on an Arduino to writing ARM assembly that a C program can call.
 
-![Human subclasses and the creation of Tinashe](tinashe.gif)
+![Student and Instructor inherit from Person. Tinashe studies computer engineering and works with C/C++, C# .NET, and VHDL.](tinashe.gif)
 
 ### Selected projects
 
