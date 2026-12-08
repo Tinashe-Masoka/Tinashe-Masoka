@@ -4,7 +4,7 @@ I study computer engineering at the University of Alberta. I like building syste
 
 I’m also curious about how software works. One thing I love about object-oriented programming is that I can model a motor I can hold in my hand just as naturally as I can model an idea like a trajectory. I enjoy building an intuition for where to draw the boundaries. What should each object know? What should it be responsible for?
 
-![Student and Instructor inherit from Person. Tinashe studies computer engineering and works with C/C++, C# .NET, and VHDL.](tinashe.gif)
+![ComputerEngineer inherits from Engineer, which inherits from Human. Tinashe studies computer engineering and works with C/C++, C# .NET, and VHDL.](tinashe.gif)
 
 ### Selected projects
 
