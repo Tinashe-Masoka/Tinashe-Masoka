@@ -1,8 +1,8 @@
 ![Tinashe Masoka | A two-link robot arm traces an ellipse alongside its forward kinematics equations](banner.gif)
 
-I study computer engineering at the University of Alberta. I like building systems where software and hardware work together. The arm above is based on a robot I worked on in CMPUT 312. What I enjoyed was seeing the connection between the math in my code and the path a pen traced on paper.
+I study computer engineering at the University of Alberta. I like building things that bring hardware and software together. The arm above is based on a robot I worked on. My favourite part was watching the pen trace out the same curves I’d been working through in code.
 
-I’m also curious about how software works. One thing I love about object-oriented programming is that I can model a motor I can hold in my hand just as naturally as I can model an idea like a trajectory. I enjoy building an intuition for where to draw the boundaries. What should each object know? What should it be responsible for?
+I love learning how pieces of software fit together to form systems we rely on every day but rarely get to see. One thing I find especially satisfying about object-oriented programming is how far the same intuition can take me. I can use it to model a motor I can hold in my hand, or to explore how banks, businesses, and people interact in an economy.
 
 ![ComputerEngineer inherits from Engineer, which inherits from Human. Tinashe studies computer engineering and works with C/C++, C# .NET, and VHDL.](tinashe.gif)
 
